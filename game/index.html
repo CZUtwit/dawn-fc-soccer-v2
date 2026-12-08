@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn FC vs Crimson United — 7-a-side soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1410; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", Arial, sans-serif; }
+  #stage { position: relative; width: 1280px; height: 720px; }
+  canvas { display: block; width: 1280px; height: 720px; background: #14532d; }
+  #toolbar { position: absolute; top: 8px; right: 10px; display: flex; gap: 6px; }
+  #toolbar button {
+    background: rgba(8, 20, 14, 0.82); color: #e8f5e9; border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 6px; padding: 5px 10px; font-size: 13px; cursor: pointer;
+  }
+  #toolbar button:hover { background: rgba(20, 50, 32, 0.95); }
+  #toolbar button.on { background: #b45309; border-color: #fbbf24; color: #fff7ed; }
+  body.demo #toolbar { display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="toolbar">
+    <button id="btn-pause" type="button">Pause</button>
+    <button id="btn-restart" type="button">Restart</button>
+    <button id="btn-sound" type="button" class="on">Sound</button>
+    <button id="btn-diff" type="button">Pro</button>
+    <button id="btn-length" type="button">90s</button>
+    <button id="btn-2p" type="button">2P: off</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
